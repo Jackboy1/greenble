@@ -217,4 +217,4 @@ For questions or support, contact:
 
 ---
 
-Built with ❤️ for modern agriculture in Nigeria
+Built with ❤️ for modern agriculture in Nigeria.
